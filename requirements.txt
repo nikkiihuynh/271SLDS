@@ -1,0 +1,10 @@
+# Kaggle notebook - Python 3.13
+# Pytorch - for GPU training, install torch/torchvision with command from https://pytorch.org prior to running
+# `pip install -r requirements.txt`
+numpy==2.1.3
+pandas==2.3.3
+scikit-learn==1.6.1
+pillow==13.0.0
+torch==2.11.0
+torchvision==0.26.0
+psutil

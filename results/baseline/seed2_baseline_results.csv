@@ -1,0 +1,5 @@
+train,eval,seed,acc,bal_acc,macro_f1,macro_auc,mel_sens@95spec
+ham,ham_test (in-dist),2,0.7677,0.7308,0.617,0.9505,0.5542
+ham,bcn_full (cross),2,0.523,0.4492,0.3995,0.808,0.3504
+bcn,bcn_test (in-dist),2,0.6142,0.5815,0.5098,0.871,0.4899
+bcn,ham_full (cross),2,0.6406,0.5318,0.3986,0.8512,0.3872

@@ -1,0 +1,5 @@
+,acc,acc,bal_acc,bal_acc,macro_f1,macro_f1,macro_auc,macro_auc,mel_sens@95spec,mel_sens@95spec
+,mean,std,mean,std,mean,std,mean,std,mean,std
+train,,,,,,,,,,
+bcn,0.058,0.087,0.056,0.005,0.131,0.017,0.026,0.011,0.093,0.014
+ham,0.293,0.051,0.322,0.035,0.257,0.036,0.141,0.007,0.203,0.064
