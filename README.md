@@ -2,7 +2,7 @@
 Skin Lesion Dataset Shift
 
 ## Data
-The datasets are not included in the repo. Downloard them from the original sources:
+The datasets are not included in the repo. Download them from the original sources:
  - HAM10000: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DBW86T
  - BCN20000: https://api.isic-archive.com/collections/249/
 
