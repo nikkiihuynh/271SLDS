@@ -1,0 +1,1 @@
+Jensen Shannon distance (base 2, 0=identical, 1=disjoint): 0.3216
