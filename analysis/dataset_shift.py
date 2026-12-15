@@ -126,7 +126,7 @@ def stage_image_stats(a, B, data, sample, outdir):
     summ.to_csv(os.path.join(outdir, "image_stats_summary.csv"), index=False)
     print("\n== Image statistics (class-matched sample) ==")
     print(summ.round(3).to_string(index=False))
-    show = ["width", "black_frac", "crop_frac", "L_mean", "a_mean", "b_mean", "L_std", "b_std"]
+    show = ["black_frac", "crop_frac", "L_mean", "a_mean", "b_mean", "L_std", "a_std", "b_std"]
     fig, axes = plt.subplots(2, 4, figsize=(14, 6))
     for ax, c in zip(axes.ravel(), show):
         for k in ("ham", "bcn"):
