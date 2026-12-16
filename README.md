@@ -13,6 +13,16 @@ The datasets are not included in the repo. Download them from the original sourc
  - HAM10000: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DBW86T
  - BCN20000: https://api.isic-archive.com/collections/249/
 
+The datasets/ folder should contain:
+  1. HAM10000
+      - HAM10000_images_part_1
+      - HAM10000_images_part_2
+      - HAM10000_metadata
+  2. BCN20000
+      - images/
+      - BCN_metadata.csv
+      - BCN20000_gt (the groundtruth file)
+
 ## Setup:
 1. Install dependencies
 ```
